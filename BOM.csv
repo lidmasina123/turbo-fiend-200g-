@@ -1,0 +1,11 @@
+Part,Type,Quantity,Unit price (EUR),Line total (EUR),Link,Vendor,Funding,Notes
+driwe esc,Part,1,51.00,51.00,https://sobotz.com/en/product/am32-dual-brushless-drive-esc/,sobotz,Grant,
+driwe motors,Part,2,33.95,67.90,https://palmbeachbots.com/products/repeat-robotics-mini-16mm-brushless-planetary-motor-mk4-3mm-shaft,palmbeachbots,Already own,
+reciver,Part,1,16.90,16.90,https://shop.brickracing.com/Radios/Receivers-RX/BetaFPV-ELRS-Lite-Receiver-Flat-Antenna-2-4G,brickracing,Grant,
+weapon motor,Part,1,15.90,15.90,https://shop.brickracing.com/motors/Motors-combos/T-Motor-VELOX-V2306-V3-2550KV-Motor,brickracing,Grant,
+weapon esc,Part,1,24.00,24.00,https://sobotz.com/en/product/am32-micro-drive-esc/,sobotz,Grant,
+shiping brics raicing,Shipping,1,2.48,2.48,,brickracing,Grant,
+shiping for sobotz,Shipping,1,6.59,6.59,,,Grant,
+remote,Part,1,76.90,76.90,https://shop.brickracing.com/Radios/Radio-Transmitters-TX/Radiomaster-Pocket-Crush-ELRS-2-4G-Remote,,Already own,
+Total,,,,261.67,,,,
+Grant total,,,,116.87,,,,
