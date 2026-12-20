@@ -1,125 +1,204 @@
+
 # Turbo Fiend 200g
 
-I wanted to build a 200 g combat robot that could challenge the current meta, which is dominated by 2WD drum bots.
+**Turbo Fiend 200g** is a 200 g combat robot inspired by the 3 lb world champion Turbo Fiend. The design aims to challenge the current 200 g meta, which is dominated by conventional 2WD drum bots.
 
-Instead of simply building another conventional drum bot, I started researching alternative designs and came across **Turbo Fiend**, a robot that won the 3 lb World Championship two years ago.
+Instead of building another standard drum bot, I wanted to explore a different approach. After researching successful combat robots, I came across Turbo Fiend and was particularly interested in its combination of a wide drivetrain, a small high-speed spinning weapon and long TPU forks.
 
-What interested me about its design was how it combined a wide drivetrain, a small and fast-spinning weapon, and long TPU forks. This combination allowed it to control engagements and get underneath opponents, including eggbeaters.
+This combination allows the robot to control engagements, get underneath opponents and maintain good driving performance.
 
-I wanted to take inspiration from this design and develop something similar for the 200 g weight class, adapting the concept to the smaller weight limit and the current meta.
+My goal is to adapt these design principles to the 200 g weight class, creating a compact robot capable of competing against the current meta.
+<img width="615" height="352" alt="image" src="https://github.com/user-attachments/assets/8c4c6616-0c83-438e-91af-fbcaf1dde381" />
+<img width="724" height="553" alt="image" src="https://github.com/user-attachments/assets/544b38a3-da43-4229-85a3-053af5f79a54" />
+<img width="599" height="234" alt="image" src="https://github.com/user-attachments/assets/54ed459c-7dba-46af-9b58-93154c580f84" />
 
----
-
-# Design and Development
-
-## 1. Choosing the Electronics
-
-I wanted the robot to have a fairly powerful drivetrain while keeping the cost low.
-
-I decided to experiment with DIY brushless drive motors left over from previous robots. I built these using 1204 500KV motors mounted to 16 mm planetary gearboxes. Each motor cost approximately €15, which is significantly cheaper than many alternative solutions costing €40 or more.
-
-For the weapon, I decided to use an EMAX 2205 2300KV motor, as I had seen other combat robot builders successfully using similar motors.
-
-After choosing the motors, I downloaded their CAD models and arranged everything in Fusion 360 to start designing the chassis around the electronics.
-
-## 2. Weapon and Wheels
-
-I designed a small, single-tooth spinning disk for the weapon.
-
-I also balanced the weapon to reduce vibration during operation.
-
-For the drivetrain, I chose **25 mm wheels**, providing a good balance between torque and speed.
-
-## 3. Motors, Battery and Electronics Layout
-
-I added the battery and the second drive motor to the CAD assembly.
-
-I also started arranging the electronics to find suitable mounting positions and make the internal layout as compact as possible.
-
-For the drivetrain electronics, I decided to use the Repeat Robotics AM32 Dual Brushless Drive ESC.
-
-## 4. Chassis Design
-
-I experimented with different chassis shapes and layouts before settling on a design.
-
-The chassis will most likely be manufactured from TPU, using a relatively hard TPU material to provide flexibility and impact resistance.
-
-I also added the weapon motor to the CAD assembly and started designing the surrounding structure.
-
-## 5. Mounting the Drive Motors and Forks
-
-I mounted both drive motors using M2.2 screws.
-
-The motors will also receive TPU support underneath to help secure them in place.
-
-I designed and mounted the front forks, which will most likely be manufactured from TPU or PA12.
-
-The forks are designed to help the robot get underneath opponents more easily, giving it an advantage against conventional drum and eggbeater designs.
-
-## 6. Mirroring the Chassis
-
-I mirrored the floor and added additional fillets and chamfers to improve the design.
-
-I also added a bearing seat on the opposite side of the weapon, designed for an **11 mm outer diameter and 5 mm inner diameter bearing**.
-
-Additionally, I created a channel through the middle of the chassis for the electronics and wiring.
-
-## 7. Mirroring Both Sides
-
-I mirrored the other side of the chassis and added small guards in front of the wheels to provide some protection.
-
-I also added more chamfers and fillets throughout the design to smooth out the geometry and improve the overall appearance.
-
-## 8. Motor Guard
-
-I designed a small motor guard to prevent the drive motor outrunners from rubbing against the wiring.
-
-The guard will be manufactured from **PA12**, as it is lightweight and has good heat resistance.
-
-## 9. Top Plate and Fork Improvements
-
-I designed the top plate and mounted it using 2.3 mm wood screws.
-
-The final top plate will be manufactured from **1 mm carbon fiber**, keeping the robot lightweight while providing additional structural strength.
-
-I also improved the fork geometry to help the robot get underneath opponents more easily.
-
-## 10. Electronics Integration
-
-I added the electronics to the CAD assembly, including:
-
-- Repeat Robotics AM32 Dual Brushless Drive ESC
-- BetaFPV ELRS Lite receiver
-
-I also made additional improvements to the CAD model by adding more fillets and chamfers.
-
-Finally, I organized the CAD files, named all the components properly, and assigned different colours to make the assembly easier to understand.
+<img width="848" height="714" alt="Ekrānuzņēmums 2026-12-19 215632" src="https://github.com/user-attachments/assets/bb045d81-55fb-45fd-b729-893185544d08" />
 
 ---
 
-# Current Design Specifications
+# Features
 
-| Specification | Value |
+## 1. Wide 2WD Drivetrain
+
+The robot uses two independently driven brushless planetary gearmotors. The wide drivetrain provides a stable platform and helps with positioning during fights.
+
+## 2. High-Speed Single-Tooth Weapon
+
+Instead of a large drum or eggbeater, Turbo Fiend 200g uses a compact single-tooth spinning disk.
+
+The smaller weapon allows more weight to be allocated to the drivetrain and chassis while maintaining the ability to deliver powerful impacts.
+
+The weapon is driven by a T-Motor VELOX V2306 V3 2550KV brushless motor.
+
+## 3. Long TPU Forks
+
+The front forks are designed to get underneath opponents and improve engagement control.
+
+They are planned to be made from flexible TPU to provide impact resistance and reduce the chance of breaking during fights.
+
+## 4. Lightweight Chassis
+
+The chassis combines 3D-printed components with a 1 mm carbon-fibre top plate.
+
+The design aims to keep the robot lightweight while protecting the internal components.
+
+
+
+## 5. Motor Protection
+
+Custom PA12 motor guards protect the exposed motor output areas and prevent wires from rubbing against rotating components.
+
+---
+
+# Mechanical Design
+
+## Chassis
+
+The chassis is designed around the placement of the drivetrain, weapon system and electronics.
+
+The floor has been mirrored to create symmetrical mounting positions and includes an internal channel for routing wires through the centre of the robot.
+
+The design also includes additional fillets and chamfers to improve geometry and remove unnecessary sharp edges.
+
+## Drive System
+
+- 2 × Repeat Robotics Mini 16 mm brushless planetary gearmotors
+- 25 mm wheels
+
+## Weapon System
+
+The weapon uses a balanced single-tooth disk driven by a T-Motor VELOX V2306 V3 2550KV brushless motor.
+
+The motor was selected because of its 4 mm titanium shaft, which offers improved durability compared with smaller motor shafts.
+
+## Forks
+
+The front forks are designed to improve the robot's ability to get underneath opponents.
+
+Their geometry has been refined to make the leading edges thinner and improve engagement against low-profile opponents.
+
+The planned material is TPU, although PA12 is also being considered.
+
+## Top Plate
+
+The top plate is designed to be manufactured from 1 mm carbon fibre.
+
+It is attached to the chassis using 2.3 mm wood screws.
+
+---
+
+# Wierind diagram 
+
+<img width="1034" height="1026" alt="image" src="https://github.com/user-attachments/assets/81d4e771-7c7a-4263-9289-9e6ef0789806" />
+
+
+| Component | Model |
 |---|---|
-| Weight class | 200 g |
-| Drivetrain | 2WD |
-| Drive motors | 2 × DIY 1204 500KV |
-| Gearboxes | 16 mm planetary gearboxes |
-| Wheels | 25 mm |
-| Weapon motor | EMAX 2205 2300KV |
-| Weapon | Single-tooth spinning disk |
-| Weapon support | 11 mm OD / 5 mm ID bearing |
-| Drive ESC | Repeat Robotics AM32 Dual Brushless |
-| Receiver | BetaFPV ELRS Lite |
-| Chassis material | Hard TPU (planned) |
-| Fork material | TPU or PA12 |
-| Top plate | 1 mm carbon fiber |
-| Motor guard | PA12 |
+| Drive ESC | AM32 Dual Brushless Drive ESC |
+| Drive motors | 2 × Repeat Robotics Mini 16 mm Brushless Planetary Motor MK4 |
+| Weapon ESC | AM32 Micro Drive ESC |
+| Weapon motor | T-Motor VELOX V2306 V3 2550KV |
+| Receiver | BetaFPV ELRS Lite 2.4GHz |
+| Transmitter | RadioMaster Pocket Crush ELRS |
+
+## Radio Control
+
+The robot uses ExpressLRS 2.4GHz for radio communication.
+
+The BetaFPV ELRS Lite receiver connects to the control system and receives commands from the RadioMaster Pocket Crush transmitter.
 
 ---
 
-# Additional Information
+# Bill of Materials
 
-This project is still under development.
+| Part | Link | Price (€) | Qty | Total (€) |
+|---|---|---:|---:|---:|
+| AM32 Dual Brushless Drive ESC | [SoBotz](https://sobotz.com/en/product/am32-dual-brushless-drive-esc/) | 51.00 | 1 | 51.00 |
+| Repeat Robotics Mini 16mm Brushless Planetary Motor MK4 | [Palm Beach Bots](https://palmbeachbots.com/products/repeat-robotics-mini-16mm-brushless-planetary-motor-mk4-3mm-shaft) | 33.95 | 2 | 67.90 |
+| BetaFPV ELRS Lite Receiver | [Brick Racing](https://shop.brickracing.com/Radios/Receivers-RX/BetaFPV-ELRS-Lite-Receiver-Flat-Antenna-2-4G) | 16.90 | 1 | 16.90 |
+| T-Motor VELOX V2306 V3 2550KV | [Brick Racing](https://shop.brickracing.com/motors/Motors-combos/T-Motor-VELOX-V2306-V3-2550KV-Motor) | 15.90 | 1 | 15.90 |
+| AM32 Micro Drive ESC | [SoBotz](https://sobotz.com/en/product/am32-micro-drive-esc/) | 24.00 | 1 | 24.00 |
+| Brick Racing Shipping | — | 2.48 | 1 | 2.48 |
+| SoBotz Shipping | — | 6.59 | 1 | 6.59 |
+| RadioMaster Pocket Crush ELRS | [Brick Racing](https://shop.brickracing.com/Radios/Radio-Transmitters-TX/Radiomaster-Pocket-Crush-ELRS-2-4G-Remote) | 76.90 | 1 | 76.90 |
 
-The CAD design is being refined before manufacturing begins. More photos, assembly instructions, manufacturing details, and testing results will be added as the robot progresses.
+## Total Cost
+
+**€261.67**
+
+
+# Manufacturing
+
+The robot uses a combination of 3D printing and carbon-fibre fabrication.
+
+| Material | Estimated requirement | Application |
+|---|---:|---|
+| 3D-printing filament | 80 g | Printed components |
+| Carbon fibre | 20 × 10cm sheet | 1 mm top plate |
+| TPU | 60g | Forks and flexible motor supports |
+| PA12 | 10g | Motor guards |
+
+
+
+
+# Assembly
+
+The robot is designed with modular components to make manufacturing, assembly and maintenance easier.
+
+## Step 1 – Prepare the Chassis
+
+3D-print the chassis components and manufacture the carbon-fibre top plate.
+
+Check that all mounting holes and component interfaces align correctly.
+
+## Step 2 – Install the Drive Motors
+
+Mount both Repeat Robotics brushless planetary gearmotors using M2 screws.
+
+Install the wheels and check that both sides rotate freely.
+
+## Step 3 – Install the Motor Guards
+
+Install the custom PA12 motor guards.
+
+Make sure the guards prevent wires from contacting the rotating motor outputs.
+
+## Step 4 – Install the Weapon Motor
+
+Mount the T-Motor VELOX V2306 V3 2550KV motor in its dedicated mounting position.
+
+Install the weapon disk and verify that it is properly balanced and has sufficient clearance.
+
+## Step 5 – Install the Forks
+
+Attach the TPU forks to the front of the chassis.
+
+Check their alignment and ground clearance.
+
+## Step 6 – Install the Electronics
+
+Mount the AM32 Dual Brushless Drive ESC, weapon ESC and ELRS receiver.
+
+Route the wiring through the central electronics channel.
+
+## Step 7 – Connect the Electronics
+
+Connect the battery, ESCs, motors and receiver according to the wiring diagram.
+
+Configure the ESCs and verify motor directions.
+
+## Step 8 – Finish Assembly
+
+Install the carbon-fibre top plate using 2.3 mm wood screws.
+
+Secure the battery and check that all components are properly mounted.
+
+## Step 9 – Testing
+
+Test the drivetrain, weapon system and radio control independently.
+
+Verify the failsafe, motor directions and weapon operation before any combat testing.
+
+
+
+
